@@ -25,16 +25,8 @@
 						>REQUEST SERVED
 					</p>
 					<label class="theme-toggle" for="theme-dark">
-						<input
-							id="theme-dark"
-							type="checkbox"
-							role="switch"
-							checked
-						/>
-						<span
-							class="theme-toggle-track"
-							aria-hidden="true"
-						></span>
+						<input id="theme-dark" type="checkbox" role="switch" checked />
+						<span class="theme-toggle-track" aria-hidden="true"></span>
 						Dark mode
 					</label>
 				</div>
@@ -215,39 +207,29 @@
 							</p>
 						</section>
 
-						<section
-							class="panel workload"
-							aria-labelledby="workload-title"
-						>
-							<h2 id="workload-title">
-								<span class="workload-symbol" aria-hidden="true"
-									>◆</span
-								>
-								WORKLOAD INSTANCE
-							</h2>
+				<section class="terminal" aria-labelledby="response-title">
+					<header class="terminal-bar">
+						<span class="window-dots" aria-hidden="true">
+							<span class="dot"></span>
+							<span class="dot"></span>
+							<span class="dot"></span>
+						</span>
+						<span>response / identity</span>
+					</header>
+					<div class="terminal-body">
+						<p class="command"><span aria-hidden="true">&gt;</span> HTTP server</p>
+						<h2 id="response-title">Application and pod</h2>
+						<dl>
+							<dt>APPLICATION</dt>
+							<dd><code>$app</code></dd>
 
-							<dl>
-								<div>
-									<dt>Application</dt>
-									<dd><code>$app</code></dd>
-								</div>
+							<dt>VERSION</dt>
+							<dd><code>$app_version</code></dd>
 
-								<div>
-									<dt>Version</dt>
-									<dd><code>$app_version</code></dd>
-								</div>
-
-								<div>
-									<dt>Pod hostname</dt>
-									<dd><code class="pod">$pod</code></dd>
-								</div>
-
-								<div>
-									<dt>Team</dt>
-									<dd><code>$team</code></dd>
-								</div>
-							</dl>
-						</section>
+							<dt>POD HOSTNAME</dt>
+							<dd><code class="pod">$pod</code></dd>
+						</dl>
+						<p class="terminal-note">Same code. Separate workloads.</p>
 					</div>
 				</section>
 			</main>
@@ -258,6 +240,6 @@
 				<span>Served by $app </span>
 				<a href="mailto:$team_mail">Contact us!</a>
 			</footer>
-		</div>
+		</div>
 	</body>
 </html>
