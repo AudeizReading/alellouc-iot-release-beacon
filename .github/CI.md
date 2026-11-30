@@ -72,8 +72,13 @@ workflow has run on a PR:
    subject to these checks.
 
 The workflow uses only `contents: read` and never uses `pull_request_target`.
-PR path filters cover `app/**`, `tests/**`, `.github/scripts/**`, and both
-workflow files. A PR changing only other paths does not start the workflow;
+PR path filters cover `app/**`, `tests/**`, `.github/scripts/**`, and
+`.github/workflows/pr-checks.yaml`. The publication resource is
+`.github/workflows/release-image-docker.yaml`; the current filter still names
+its former path, `.github/workflows/release-publish.yaml`. A PR changing only
+the actual publication workflow is therefore not covered by that filter.
+The YAML filter has not been changed by this documentation update.
+A PR changing only other paths does not start the workflow;
 a required check may then remain pending and block merging. Non-target
 branches skip the job. The ruleset and these filters must agree with the
 desired merge policy. Ruleset availability depends on the repository's GitHub plan
